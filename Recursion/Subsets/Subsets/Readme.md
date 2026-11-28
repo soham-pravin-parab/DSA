@@ -8,3 +8,7 @@ to include it or to exclude it
 # Intuition 
 # Algorithm 
 # Complexity 
+
+Time Complexity : O(n)
+
+Space Complexity : O(1)
