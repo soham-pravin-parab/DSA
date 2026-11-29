@@ -7,3 +7,6 @@ enabling efficient skipping during recursion.
 # Intuition 
 # Algorithm 
 # Complexity 
+Time Complexity : O(1)
+
+Space Complexity : O(n²)
