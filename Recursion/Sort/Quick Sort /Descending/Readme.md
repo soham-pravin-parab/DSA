@@ -8,3 +8,6 @@ greater than or equal to on the the left
 # Intuition 
 # Algorithm 
 # Complexity 
+Time Complexity : O(n log n)
+
+Space Complexity : O(1)
