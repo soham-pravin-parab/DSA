@@ -4,3 +4,6 @@ The int search(int key) function performs linear search starting at head with in
 # Intuition 
 # Algorithm 
 # Complexity 
+Time Complexity : O(n)
+
+Space Complexity : O(1)
