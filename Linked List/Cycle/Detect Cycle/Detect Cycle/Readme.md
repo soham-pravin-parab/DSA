@@ -8,3 +8,5 @@ as long as the fast and it's next aren't null
 If slow pointer meets the fast pointer then the cycle 
 exist. 
 # Intuition 
+# Algorithm 
+# Complexity 
