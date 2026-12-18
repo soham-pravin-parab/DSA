@@ -10,3 +10,6 @@
 ## Intuition 
 ## Algorithm 
 ## Complexity 
+Time complexity : O(N)
+
+Space complexity : O(1)
