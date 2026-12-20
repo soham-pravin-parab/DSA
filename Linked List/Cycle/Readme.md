@@ -10,4 +10,8 @@ Time complexity : O(n)
 Space complexity : O(1)
 
 # Linked List Detect Cycle (Leetcode 142)
+# Brute Force
+## Explaination
+
+# Optimised
 ## Explaination
