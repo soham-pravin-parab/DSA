@@ -23,3 +23,6 @@ The working of this code is same as the previous the optimisation made is that t
 ## Intuition 
 ## Algorithm 
 ## Complexity 
+Time complexity : O(N)
+
+Space complexity : O(1)
