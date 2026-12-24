@@ -9,3 +9,6 @@ the remainder with the larger head .
 # Intuition 
 # Algorithm 
 # Complexity 
+Time complexity : O(N)
+
+Space Complexity : O(1)
