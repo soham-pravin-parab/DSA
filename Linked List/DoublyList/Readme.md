@@ -1,4 +1,4 @@
 
-# POP fornt 
-# POP back
+# Pop fornt 
+# Push back
 # Push front 
