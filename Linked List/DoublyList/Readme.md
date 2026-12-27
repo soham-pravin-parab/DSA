@@ -14,3 +14,5 @@ This code allocates a new node with data set to val , next and previous implicit
 # Push front 
 ## Explanation 
 ## Intuition 
+## Algorithm 
+## Complexity 
