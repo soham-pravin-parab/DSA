@@ -13,6 +13,7 @@ This code allocates a new node with data set to val , next and previous implicit
 ## Complexity 
 # Push front 
 ## Explanation 
+For non-empty lists, push_front links the new node: newNode->next = head, then head->prev = newNode, and updates head = newNode to shift the start. This preserves the doubly linked property, allowing reverse traversal if implemented.
 ## Intuition 
 ## Algorithm 
 ## Complexity 
